@@ -1,6 +1,6 @@
-To make the graphs I plan to first download the pdfs into an excel file. I use separate excel files for all of them 
-Here is an example which is the hours: 
-![hours1](https://github.com/rish4863/course-evaulation/assets/85361929/286d126c-a1d1-48ab-9c2a-2ae98afd2b64)
+To make the graphs I plan to first download the pdfs into an excel file. I use separate excel files for all of them. Here is an example which are the hours.
+ 
+![hours1](https://github.com/rish4863/course-evaulation/assets/85361929/e4b24ef2-4314-49ff-8e31-ce3ce4e22892)
 
 
 
