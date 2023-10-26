@@ -4,7 +4,11 @@ To make the graphs I plan to first download the pdfs into an excel file. I use s
 
 
 
-Next I plan to use the spyder code to help export the graphs as pdfs from smallest to largest and based  on different categories. 
+Next I plan to use the spyder code to help me make the graphs and it will show the percentage and a wide variety of grades for example: 
+[expected_grades.pdf](https://github.com/rish4863/course-evaulation/files/13181186/expected_grades.pdf)
+
+
+
 
 Here is the spyder code:
 ![code](https://github.com/rish4863/course-evaulation/assets/85361929/7e534be6-6abb-44b2-9dcc-600ec5558b50)
