@@ -17,3 +17,9 @@ Here is the spyder code:
 
 
  First I put in the import pandas. Next I do the df. read which reads the CSV file. Next I put in the plt bar graphs syntax which creates the bar graphs and pick the blue color as the default. 
+
+Here is the finished result: 
+
+
+
+![grades](https://github.com/rish4863/course-evaulation/assets/85361929/e0079c20-4505-420b-abcc-b125c2872995)
