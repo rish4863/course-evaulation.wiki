@@ -16,4 +16,4 @@ Here is the spyder code:
 
 
 
- First I put in the import pandas. Next I do the df. read which reads the CSV file. Next I put in the plt bar graphs syntax which creates the bar graphs 
+ First I put in the import pandas. Next I do the df. read which reads the CSV file. Next I put in the plt bar graphs syntax which creates the bar graphs and pick the blue color as the default. 
