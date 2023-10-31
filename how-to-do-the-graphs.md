@@ -12,4 +12,4 @@ Next I plan to use the spyder code to help me make the graphs and it will show t
 
 Here is the spyder code:
 ![code](https://github.com/rish4863/course-evaulation/assets/85361929/7e534be6-6abb-44b2-9dcc-600ec5558b50)
- 
+ First I put in the import pandas. Next I do the df. read which reads the CSV file. Next I put in the plt bar graphs syntax which creates the bar graphs 
