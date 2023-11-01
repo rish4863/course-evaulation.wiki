@@ -1,0 +1,1 @@
+Went over project with Dr. Cumbie, said it was good and that he check more on Thursday. He really liked the way that I got the data down and how I organized into steps. 
