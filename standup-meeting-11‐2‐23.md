@@ -1,1 +1,1 @@
-I spoke to Dr. Cumbie and he advised me to use codepen io to help me put the pdfs into a github page. This is what I'll be working on this week. I have a good feeling about this project. 
+I spoke to Dr. Cumbie and he advised me to use codepen io to help me put the pdfs into a github page. This is what I'll be working on this week. I have a good feeling about this project. He said that I can use codepen. io to make the pdfs so I can put it in on Github
