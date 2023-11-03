@@ -1,0 +1,1 @@
+I spoke to Dr. Cumbie and he advised me to use codepen io to help me put the pdfs into a github page. This is what I'll be working on this week. I have a good feeling about this project. 
