@@ -1,0 +1,1 @@
+Me and Dr. Cumbie talk about how to make the readme more appealing to  instructors. He said that what I was doing so far is good. He also showed me that people will need to know about how to use the code and the steps for it to run it. I will get that done before the deadline for the deployment. 
